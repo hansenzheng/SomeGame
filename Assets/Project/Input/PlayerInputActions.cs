@@ -898,7 +898,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": ""Point"",
-                    ""type"": ""PassThrough"",
+                    ""type"": ""Value"",
                     ""id"": ""ab5e0ced-f903-4da2-b532-edb449772ae6"",
                     ""expectedControlType"": ""Vector2"",
                     ""processors"": """",
